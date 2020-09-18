@@ -1,3 +1,20 @@
+# Actuarial Jobs in Academia
+
+## Where to look for?
+
+### Sign up to the mailing lists
+* Society of Actuaries [Public Listservs](https://www.soa.org/news-and-publications/listservs/list-public-listservs/)
+  * Academic Listserv
+  * Education & Research Section
+
+* KU Leuven [Actuarial and Financial Mathematics Information mailing list](https://ls.kuleuven.be/cgi-bin/wa?SUBED1=AFMATH&A=1)
+
+### Websites
+* American Risk and Insurance Association [job postings](https://www.aria.org/rmi-academic-research-professional-job-postings/)
+* American Mathematical Society [mathjobs](https://www.mathjobs.org/jobs)
+  * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the key words, e.g. actuarial science
+* Universities usually have their own websites for their job opportunities. Click [here](https://www.soa.org/Education/Resources/actuarial-colleges/actuarial-college-listings-details.aspx) for a list of universities and colleges with actuarial programs. 
+
 # Manage Reference
 
 ## EndNote
