@@ -21,7 +21,7 @@
 
 The BibTeX Export style in EndNote uses the 'RN' Record Number as the key, making it hard to reference the entry. One solution is to download the [style](https://endnote.com/style_download/bibtex-export-using-en-label-field/) that uses the Label field as the key, and then [install](https://utas.libguides.com/EndNote/Styles) the style in EndNote. 
 
-As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_download/bibtex-export-using-en-label-field/) has a small bug. If you click `Templates` under `Bibliography` and scroll down the reference type of Report, you can see two `type` fields. It is safe to delete the second one and the comma followed by the `year` field. 
+As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_download/bibtex-export-using-en-label-field/) has a small bug. If you click `Templates` under `Bibliography` and scroll down the reference type of **Report**, you can see two `type` fields. It is safe to delete the second one and the comma followed by the `year` field, so the template of **Report** looks like something below. 
 ```
 @techreport{|Label,|
 |   `author = `{Author},
