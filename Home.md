@@ -12,7 +12,7 @@
 ### Websites
 * American Risk and Insurance Association [job postings](https://www.aria.org/rmi-academic-research-professional-job-postings/)
 * American Mathematical Society [mathjobs](https://www.mathjobs.org/jobs)
-  * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the key words, e.g. actuarial science
+  * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the keywords, e.g. actuarial science
 * Universities usually have their own websites for their job opportunities. Click [here](https://www.soa.org/Education/Resources/actuarial-colleges/actuarial-college-listings-details.aspx) for a list of universities and colleges with actuarial programs. 
 
 # Manage Reference
@@ -20,6 +20,23 @@
 ## EndNote
 
 The BibTeX Export style in EndNote uses the 'RN' Record Number as the key, making it hard to reference the entry. One solution is to download the [style](https://endnote.com/style_download/bibtex-export-using-en-label-field/) that uses the Label field as the key, and then [install](https://utas.libguides.com/EndNote/Styles) the style in EndNote. 
+
+As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_download/bibtex-export-using-en-label-field/) has a small bug. If you click `Templates` under `Bibliography` and scroll down the reference type of Report, you can see two `type` fields. It is safe to delete the second one and the comma followed by the `year` field. 
+```
+@techreport{|Label,|
+|   `author = `{Author},
+|   `title = `{Title},
+|   `institution = `{Institution},
+|   `note = `{Notes},
+|   `number = `{Report Number},
+|   `type = `{Type},
+|   `month = `{Date},
+|   `abstract = `{Abstract},
+|   `keywords = `{Keywords},
+|   `DOI = `{DOI},
+|   `url = `{URL},
+|   `year = `{Year}
+```
 
 # Prepare Documents
 
