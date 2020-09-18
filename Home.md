@@ -13,6 +13,8 @@
 * American Risk and Insurance Association [job postings](https://www.aria.org/rmi-academic-research-professional-job-postings/)
 * American Mathematical Society [mathjobs](https://www.mathjobs.org/jobs)
   * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the keywords, e.g. actuarial science
+* Times Higher Education [job board](https://www.timeshighereducation.com/unijobs/)
+* [ScholarshipDb.net](https://scholarshipdb.net/)
 * Universities usually have their own websites for their job opportunities. Click [here](https://www.soa.org/Education/Resources/actuarial-colleges/actuarial-college-listings-details.aspx) for a list of universities and colleges with actuarial programs. 
 
 <!-- a normal html comment 
