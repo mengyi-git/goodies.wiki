@@ -9,17 +9,31 @@
 
 * KU Leuven [Actuarial and Financial Mathematics Information mailing list](https://ls.kuleuven.be/cgi-bin/wa?SUBED1=AFMATH&A=1)
 
-### Websites
+### Visit websites
 * American Risk and Insurance Association [job postings](https://www.aria.org/rmi-academic-research-professional-job-postings/)
 * American Mathematical Society [mathjobs](https://www.mathjobs.org/jobs)
   * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the keywords, e.g. actuarial science
 * Universities usually have their own websites for their job opportunities. Click [here](https://www.soa.org/Education/Resources/actuarial-colleges/actuarial-college-listings-details.aspx) for a list of universities and colleges with actuarial programs. 
 
+<!-- a normal html comment 
+## What to expect?
+
+### Online application
+
+### Video interview
+
+### Onsite interview
+-->
+
 # Manage Reference
 
-## EndNote
+I strongly recommend managing your references in a centralised database early in your research career (e.g. after reading 10 journal articles). There is a lot of reference management software to achieve this goal. Click [here](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software) for a comparison. Some popular choices are [EndNote](https://endnote.com/), [Mendeley](https://www.mendeley.com/) and [Zotero](https://www.zotero.org/). I ended up using EndNote. The software is not free, but many universities purchase the licenses for their students and staff. 
 
-The BibTeX Export style in EndNote uses the 'RN' Record Number as the key, making it hard to reference the entry. One solution is to download the [style](https://endnote.com/style_download/bibtex-export-using-en-label-field/) that uses the Label field as the key, and then [install](https://utas.libguides.com/EndNote/Styles) the style in EndNote. 
+
+## EndNote
+EndNote works well with [BibTeX](http://www.bibtex.org/). My practice is to select all the entries in my EndNote library and export as a .txt file choosing the output style explained below. Then I copy and paste the entries in the .txt file to a .bib file to be used in my main .tex file. 
+
+The BibTeX Export style in EndNote uses the 'RN' Record Number as the key, making it hard to reference the entry. My solution is to download the [style](https://endnote.com/style_download/bibtex-export-using-en-label-field/) that uses the Label field as the key, and then [install](https://utas.libguides.com/EndNote/Styles) the style in EndNote. 
 
 As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_download/bibtex-export-using-en-label-field/) has a small bug. If you click `Templates` under `Bibliography` and scroll down the reference type of **Report**, you can see two `type` fields. It is safe to delete the second one and the comma followed by the `year` field, so the template of **Report** looks like something below. 
 ```
@@ -37,6 +51,19 @@ As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_d
 |   `url = `{URL},
 |   `year = `{Year}
 ```
+
+## JabRef
+Sometimes, say when submitting an accepted paper, you only want to include the cited references in your .bib file. My solution is to use [JabRef](https://www.jabref.org/). 
+* Open the .bib file in JabRef
+
+![image](https://user-images.githubusercontent.com/40621074/93581730-e3ec5f00-f9e4-11ea-9f99-3328c9b9524c.png)
+
+* Click `Tools` and choose `New sublibrary based on AUX file`
+
+![image](https://user-images.githubusercontent.com/40621074/93581818-fe263d00-f9e4-11ea-9a09-8633fcde8de6.png)
+
+* Choose the .aux file that has the same name as your .tex file and click `Parse` and then `Generate`
+* Save the new library 
 
 # Prepare Documents
 
