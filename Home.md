@@ -10,8 +10,8 @@
 * KU Leuven [Actuarial and Financial Mathematics Information mailing list](https://ls.kuleuven.be/cgi-bin/wa?SUBED1=AFMATH&A=1)
 
 ### Visit websites
-* Professor Emiliano A. Valdez from the University of Connecticut compiles a list of academic positions on his [website](http://www2.math.uconn.edu/~valdez/acad2021.html). 
-* American Risk and Insurance Association [job postings](https://www.aria.org/rmi-academic-research-professional-job-postings/)
+* Professor Emiliano A. Valdez from the University of Connecticut compiles a list of academic positions on his [website](https://emiliano-valdez.scholar.uconn.edu/acadposts/). 
+* American Risk and Insurance Association [job postings](https://aria.mcjobboard.net/jobs)
 * American Mathematical Society [mathjobs](https://www.mathjobs.org/jobs)
   * Click [View Jobs](https://www.mathjobs.org/jobs/list) and search for the keywords, e.g. actuarial science
 * Times Higher Education [job board](https://www.timeshighereducation.com/unijobs/)
