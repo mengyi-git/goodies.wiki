@@ -32,7 +32,10 @@
 
 I strongly recommend managing your references in a centralised database early in your research career (e.g. after reading 10 journal articles). There is a lot of reference management software to achieve this goal. Click [here](https://en.wikipedia.org/wiki/Comparison_of_reference_management_software) for a comparison. Some popular choices are [EndNote](https://endnote.com/), [Mendeley](https://www.mendeley.com/) and [Zotero](https://www.zotero.org/). I ended up using EndNote. The software is not free, but many universities purchase the licenses for their students and staff. 
 
-**Update** I have switched to Zotero because it has a free version.
+**Update** I have switched to Zotero because it is free to use without a storage subscription.
+
+## Zotero
+To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the Better BibTeX plugin. You can find the installation and configuration information [here](https://retorque.re/zotero-better-bibtex/).
 
 ## EndNote
 EndNote works well with [BibTeX](http://www.bibtex.org/). My practice is to select all the entries in my EndNote library and export as a .txt file choosing the output style explained below. Then I copy and paste the entries in the .txt file to a .bib file to be used in my main .tex file. 
