@@ -69,7 +69,7 @@ As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_d
 ## JabRef
 Sometimes, say when submitting an accepted paper, you only want to include the cited references in your .bib file. My solution is to use [JabRef](https://www.jabref.org/). 
 
-*Update* After you install the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin, you can also use Zotero to achieve the same goal.
+**Update** After you install the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin, you can also use Zotero to achieve the same goal.
 
 * Open the .bib file in JabRef
 
