@@ -109,7 +109,7 @@ Popular packages for creating and enhancing tables
 * [multirow](https://ctan.org/pkg/multirow): create tabular cells spanning multiple rows.
   * Can be paired with `multicolumn` for complex table structures ([example](https://tex.stackexchange.com/questions/167366/combining-multirow-and-multicolumn)).
 * [rotating](https://ctan.org/pkg/rotating): rotate tables, useful for fitting wide tables on portrait-oriented pages. 
-* [threeparttable](https://ctan.org/pkg/threeparttable): create table footnotes.
+* [threeparttable](https://ctan.org/pkg/threeparttable): create table footnotes ([example](https://tex.stackexchange.com/questions/54899/looking-for-a-style-guideline-to-put-many-references-in-a-table)).
 
 
 Below is a list of more specialised packages.
