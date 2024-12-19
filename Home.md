@@ -100,3 +100,8 @@ The following is a list of templates I find useful.
 
 ### Excel2LaTeX
 An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [here](https://ctan.org/tex-archive/support/excel2latex) and [add](https://support.microsoft.com/en-us/office/add-or-remove-add-ins-in-excel-0af570c4-5cf3-4fa9-9b88-403625a0b460?ui=en-us&rs=en-us&ad=us) it to Excel.
+
+### Packages
+Below is a list of specialised packages I use for various purposes.
+* [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en): to compose actuarial symbols of life contingencies and financial mathematics.
+* [changes](https://ctan.org/pkg/changes?lang=en): to manually markup changes of text, such as additions, deletions, or replacements.
