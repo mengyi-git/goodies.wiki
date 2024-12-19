@@ -38,7 +38,8 @@ I strongly recommend managing your references in a centralised database early in
 To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin. I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`, so it is the same as that used by [Google Scholar](https://scholar.google.com/).
 
 The [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin can also scan the AUX file.
-![image](https://github.com/user-attachments/assets/fb05ba76-97aa-4bca-9b8c-6967daec2581)
+
+![image](https://github.com/user-attachments/assets/c580ba5e-3b60-401f-b35a-0badf9514d7c)
 
 
 I use [ZotMoov](https://github.com/wileyyugioh/zotmoov), another plugin, to attach files to Zotero without using the Zotero storage. You can follow this [instruction](https://guides.lib.berkeley.edu/zotero/zotfile) to set it up.
