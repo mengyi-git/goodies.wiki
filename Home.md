@@ -105,8 +105,9 @@ An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [
 Popular packages for creating and enhancing tables
 * [array](https://ctan.org/pkg/array): extend the options for column formats, useful for adjusting column width ([example](https://tex.stackexchange.com/questions/115668/wrapping-text-in-multicolumn)).
 * [booktabs](https://ctan.org/pkg/booktabs): create professional-quality horizontal lines. Also useful for itemizing in table environment ([example](https://tex.stackexchange.com/questions/150492/how-to-use-itemize-in-table-environment)).
-* [longtable](https://ctan.org/pkg/longtable?lang=en): write tables that span multiple pages.
+* [longtable](https://ctan.org/pkg/longtable?lang=en): write tables that span multiple pages ([example](https://www.overleaf.com/latex/examples/a-longtable-example/xxwzfxkxxjmc)).
 * [multirow](https://ctan.org/pkg/multirow): create tabular cells spanning multiple rows.
+  * Can be paired with `multicolumn` for complex table structures ([example](https://tex.stackexchange.com/questions/167366/combining-multirow-and-multicolumn)).
 * [rotating](https://ctan.org/pkg/rotating): rotate tables, useful for fitting wide tables on portrait-oriented pages. 
 * [threeparttable](https://ctan.org/pkg/threeparttable): create table footnotes.
 
