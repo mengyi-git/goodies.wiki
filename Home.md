@@ -35,7 +35,9 @@ I strongly recommend managing your references in a centralised database early in
 **Update** I have switched to Zotero because it is free to use without a storage subscription.
 
 ## Zotero
-To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the Better BibTeX plugin. You can find the installation and configuration information [here](https://retorque.re/zotero-better-bibtex/). I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`
+To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the Better BibTeX plugin. You can find the installation and configuration information [here](https://retorque.re/zotero-better-bibtex/). I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`, so it is the same as that used by [Google Scholar](https://scholar.google.com/).
+
+I use [ZotMoov](https://github.com/wileyyugioh/zotmoov), another plugin, to attach files to Zotero without using the Zotero storage. You can follow this [instruction](https://guides.lib.berkeley.edu/zotero/zotfile) to set it up.
 
 ## EndNote
 EndNote works well with [BibTeX](http://www.bibtex.org/). My practice is to select all the entries in my EndNote library and export as a .txt file choosing the output style explained below. Then I copy and paste the entries in the .txt file to a .bib file to be used in my main .tex file. 
