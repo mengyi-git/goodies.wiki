@@ -93,7 +93,10 @@ If you are new to LaTeX, you can find some tutorials hosted by [Overleaf](https:
 Various templates can be downloaded from [here](http://www.latextemplates.com/).
 
 The following is a list of templates I find useful.
-* [Oxford Mathematics Problem Sheet](https://www.overleaf.com/latex/templates/oxford-mathematics-problem-sheet/srkrngbmqnxc)
+* [Thesis](https://www.latextemplates.com/template/masters-doctoral-thesis)
+* [Presentation](https://www.latextemplates.com/template/beamer-presentation)
+* [Poster](https://www.latextemplates.com/cat/conference-posters)
+* [Problem Sheet](https://www.overleaf.com/latex/templates/oxford-mathematics-problem-sheet/srkrngbmqnxc)
 
 ### Excel2LaTeX
 An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [here](https://ctan.org/tex-archive/support/excel2latex) and [add](https://support.microsoft.com/en-us/office/add-or-remove-add-ins-in-excel-0af570c4-5cf3-4fa9-9b88-403625a0b460?ui=en-us&rs=en-us&ad=us) it to Excel.
