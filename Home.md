@@ -37,6 +37,10 @@ I strongly recommend managing your references in a centralised database early in
 ## Zotero
 To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin. I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`, so it is the same as that used by [Google Scholar](https://scholar.google.com/).
 
+The [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin can also scan the AUX file.
+![image](https://github.com/user-attachments/assets/fb05ba76-97aa-4bca-9b8c-6967daec2581)
+
+
 I use [ZotMoov](https://github.com/wileyyugioh/zotmoov), another plugin, to attach files to Zotero without using the Zotero storage. You can follow this [instruction](https://guides.lib.berkeley.edu/zotero/zotfile) to set it up.
 
 ## EndNote
@@ -63,6 +67,9 @@ As of 18 Sept 2020, the style downloaded from [here](https://endnote.com/style_d
 
 ## JabRef
 Sometimes, say when submitting an accepted paper, you only want to include the cited references in your .bib file. My solution is to use [JabRef](https://www.jabref.org/). 
+
+*Update* After you install the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin, you can also use Zotero to achieve the same goal.
+
 * Open the .bib file in JabRef
 
 ![image](https://user-images.githubusercontent.com/40621074/93581730-e3ec5f00-f9e4-11ea-9f99-3328c9b9524c.png)
