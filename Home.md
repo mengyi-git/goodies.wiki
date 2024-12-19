@@ -35,7 +35,7 @@ I strongly recommend managing your references in a centralised database early in
 **Update** I have switched to Zotero because it is free to use without a storage subscription.
 
 ## Zotero
-To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the Better BibTeX plugin. You can find the installation and configuration information [here](https://retorque.re/zotero-better-bibtex/). I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`, so it is the same as that used by [Google Scholar](https://scholar.google.com/).
+To integrate Zotero with [BibTeX](http://www.bibtex.org/), I recommend installing the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin. I changed my citation key formula to `auth.lower+year+shorttitle(1,0).lower`, so it is the same as that used by [Google Scholar](https://scholar.google.com/).
 
 I use [ZotMoov](https://github.com/wileyyugioh/zotmoov), another plugin, to attach files to Zotero without using the Zotero storage. You can follow this [instruction](https://guides.lib.berkeley.edu/zotero/zotfile) to set it up.
 
@@ -83,4 +83,4 @@ If you are new to LaTeX, you can find some tutorials hosted by [Overleaf](https:
 Various templates can be downloaded from [here](http://www.latextemplates.com/).
 
 ### Excel2LaTeX
-An efficient tool to convert excel spreadsheets to LaTeX tables. Download from [here](https://ctan.org/tex-archive/support/excel2latex) and [add](https://support.microsoft.com/en-us/office/add-or-remove-add-ins-in-excel-0af570c4-5cf3-4fa9-9b88-403625a0b460?ui=en-us&rs=en-us&ad=us) it to Excel.
+An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [here](https://ctan.org/tex-archive/support/excel2latex) and [add](https://support.microsoft.com/en-us/office/add-or-remove-add-ins-in-excel-0af570c4-5cf3-4fa9-9b88-403625a0b460?ui=en-us&rs=en-us&ad=us) it to Excel.
