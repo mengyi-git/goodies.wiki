@@ -102,7 +102,15 @@ The following is a list of templates I find useful.
 An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [here](https://ctan.org/tex-archive/support/excel2latex) and [add](https://support.microsoft.com/en-us/office/add-or-remove-add-ins-in-excel-0af570c4-5cf3-4fa9-9b88-403625a0b460?ui=en-us&rs=en-us&ad=us) it to Excel.
 
 ### Packages
-Below is a list of specialised packages I use for various purposes.
-* [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en): to compose actuarial symbols of life contingencies and financial mathematics.
-* [changes](https://ctan.org/pkg/changes?lang=en): to manually markup changes of text, such as additions, deletions, or replacements.
-* [longtable](https://ctan.org/pkg/longtable?lang=en): to write tables that span multiple pages.
+Popular packages for creating and enhancing tables
+* [array](https://ctan.org/pkg/array): extend the options for column formats, useful for adjusting column width ([example](https://tex.stackexchange.com/questions/115668/wrapping-text-in-multicolumn)).
+* [booktabs](https://ctan.org/pkg/booktabs): create professional-quality horizontal lines.
+* [longtable](https://ctan.org/pkg/longtable?lang=en): write tables that span multiple pages.
+* [multirow](https://ctan.org/pkg/multirow): create tabular cells spanning multiple rows.
+* [rotating](https://ctan.org/pkg/rotating): rotate tables, useful for fitting wide tables on portrait-oriented pages. 
+* [threeparttable](https://ctan.org/pkg/threeparttable): create table footnotes.
+
+
+Below is a list of more specialised packages.
+* [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en): compose actuarial symbols of life contingencies and financial mathematics.
+* [changes](https://ctan.org/pkg/changes?lang=en): manually markup changes of text, useful for paper revision.
