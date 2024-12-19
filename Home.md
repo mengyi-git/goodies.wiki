@@ -105,3 +105,4 @@ An efficient tool to convert Excel spreadsheets to LaTeX tables. Download from [
 Below is a list of specialised packages I use for various purposes.
 * [actuarialsymbol](https://ctan.org/pkg/actuarialsymbol?lang=en): to compose actuarial symbols of life contingencies and financial mathematics.
 * [changes](https://ctan.org/pkg/changes?lang=en): to manually markup changes of text, such as additions, deletions, or replacements.
+* [longtable](https://ctan.org/pkg/longtable?lang=en): to write tables that span multiple pages.
